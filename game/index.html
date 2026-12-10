@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<style>
+  body { background:#14161c; color:#e8e0d0; font-family:ui-monospace,Menlo,Consolas,monospace; margin:0; }
+  #wrap { display:flex; gap:18px; padding:14px 18px; align-items:flex-start; }
+  #map { font-size:15px; line-height:1.12; letter-spacing:2px; background:#1b1e26; padding:10px 12px; border:2px solid #3a3f4d; margin:0; }
+  #panel { width:430px; font-size:14px; line-height:1.45; }
+  #panel h1 { font-size:21px; margin:2px 0 8px; color:#ffd75e; letter-spacing:1px; }
+  #panel div { margin:7px 0; }
+  .quest { color:#ffe97a; } .clue { color:#a8d8ea; } .gear { color:#b8e0c8; font-size:13px; }
+  .intent { color:#ffb08a; border:1px solid #e08a4e; padding:6px 8px; }
+  .log { color:#c8c0b0; border-top:1px solid #3a3f4d; padding-top:6px; min-height:90px; }
+  .over { color:#ff8a8a; font-weight:bold; } .keys { color:#8a94a8; font-size:13px; }
+  .credits { color:#7a8498; font-size:12px; border-top:1px solid #3a3f4d; padding-top:6px; }
+</style>
+</head>
+<body>
+<div id="wrap"><pre id="map"></pre><div id="panel"></div></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
